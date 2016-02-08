@@ -2,7 +2,7 @@
  <div style='font:bold;width:250px;padding-left:5px; padding-right:5px; margin-left:5px;'>Topics<br>
 <a href=#i-what-is-this>I. What is this?</a>
 <br>
-<a href=#idtitle2>II. How to use it?</a>
+<a href=#ii-how-to-use-it>II. How to use it?</a>
 <br>
 <a href=#idtitle3>III. Resources</a>
 <br>
