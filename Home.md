@@ -6,7 +6,7 @@
 <body>
     <header>
         <section style="color:blue;float:left;padding-right:20px;">
-        <img src="https://github.com/NajlaBioinfo/DockerBIum/blob/master/Imgs/DockerBIum.png" style="width:90px;height:90px;">
+        <img src="https://github.com/NajlaBioinfo/DockerBIum/blob/master/Imgs/DockerBIum.png" style="width:50px;height:50px;">
         </section>
         <section style="color:navy;float:left;padding-left:15px;">
         <h1>DockerBIum</h1>
