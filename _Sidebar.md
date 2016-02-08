@@ -4,7 +4,7 @@
 <br>
 <a href=#ii-how-to-use-it>II. How to use it?</a>
 <br>
-<a href=#idtitle3>III. Resources</a>
+<a href=#iii-resources>III. Resources</a>
 <br>
 <a href=#idtitle4>IV. Issues and Contributing</a>
 </div>
