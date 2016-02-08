@@ -6,7 +6,7 @@
 <body>
     <header>
         <section style="color:blue;float:left;padding-right:20px;">
-        <img src="../../Imgs/DockerBIum.png" style="width:250px;height:250px;">
+        <img src="../Imgs/DockerBIum.png" style="width:250px;height:250px;">
         </section>
         <section style="color:navy;float:left;padding-left:15px;">
         <h1>DockerBIum</h1>
@@ -98,20 +98,8 @@ If you are having issues, please let me know.
 <h2 id='idtitleE'>IV.3/ Authors and Maintainers</h2>
 <p>BEN HASSINE NAJLA : <a href="MAILTO:bhndevtools@gmail.com?Subject=DockerBIum">bhndevtools@gmail.com</a></p>
 <section style="font: bold;color:green;align:center;font-size:small;">
-<footer>BHNtools-copyright2016©</footer>
 </section>
 </section>
 </article>
-<aside style='float:right; font:bold; color:navy; align:center; font-size:small; border: 1.5px solid; border-radius:20px; width:200px;'>
- <div style='font:bold;width:250px;padding-left:5px; padding-right:5px; margin-left:5px;'>Topics<br>
-<a href=#idtitle1>I. What is this?</a>
-<br>
-<a href=#idtitle2>II. How to use it?</a>
-<br>
-<a href=#idtitle3>III. Resources</a>
-<br>
-<a href=#idtitle4>IV. Issues and Contributing</a>
-</div>
-</aside>
 </body>
 </html>
