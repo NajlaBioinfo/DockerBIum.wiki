@@ -6,6 +6,6 @@
 <br>
 <a href=#iii-resources>III. Resources</a>
 <br>
-<a href=#idtitle4>IV. Issues and Contributing</a>
+<a href=#iv-issues-and-contributing>IV. Issues and Contributing</a>
 </div>
 </aside>
